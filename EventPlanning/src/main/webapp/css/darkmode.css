@@ -1,0 +1,188 @@
+/* Universal Dark Mode Base */
+body.dark-mode {
+    background: #121212;
+    color: #f5f5f5;
+}
+
+/* Header */
+.dark-mode .header {
+    background: #1f1f1f;
+    color: #f5f5f5;
+    border-bottom: 2px solid #ffd54f; /* was #bb86fc */
+}
+
+/* Form Container */
+.dark-mode .form-container {
+    background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.dark-mode .card i {
+			    font-size: 26px;
+			    margin-bottom: 15px;
+			    
+			    color: #ffd54f;
+			    transition: transform 0.4s ease, color 0.3s ease;
+			}
+			
+.dark-mode .card span {
+    font-size: 16px;
+    font-weight: bold;
+     color: #ffd54f;
+    transition: color 0.3s ease;
+}
+
+.dark-mode .container {
+	background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
+}		
+
+.dark-mode td {
+            padding: 15px 20px;
+            border-bottom: 1px solid #ccc;
+            text-align: left;
+            color: #fff;
+        }
+
+.dark-mode th {
+            background-color: #f7c04a;
+            color: #1B1B1B;
+            font-weight: bold;
+        }
+.dark-mode tr:hover {
+            background-color: #515151;
+        }
+        
+.dark-mode .button-container button {
+		    background-color: #f7e166;
+		    color: #000000;
+		    padding: 8px 10px;
+		    font-size: 15px;
+		    border: none;
+		    border-radius: 5px;
+		    cursor: pointer;
+		    transition: background 0.3s ease, transform 0.2s ease;
+		    margin-right: 10px; /* Space between buttons */
+		    margin-top: 1px;
+		}
+		
+.dark-mode .button-container button:hover {
+		    background-color: #f7c04a;
+		    color: #fff;
+		    transform: scale(1.05);
+		}        
+
+.dark-mode .button-container form button {
+		    background-color: #d32f2f;
+		    color: #fff;
+		    padding: 8px 10px;
+		    font-size: 16px;
+		    border: none;
+		    border-radius: 5px;
+		    cursor: pointer;
+		    transition: background 0.3s ease, transform 0.2s ease;
+		}
+		
+		.dark-mode .button-container form button:hover {
+		    background-color: #f44336;
+		    transform: scale(1.05);
+		}
+
+.dark-mode .btn{
+	background-color: #f7e166;
+		    color: #000000;
+		    padding: 10px 18px;
+            text-decoration: none;
+		    font-size: 15px;
+		    border: none;
+		    border-radius: 5px;
+		    cursor: pointer;
+		    display: inline-block;
+		    transition: background 0.3s ease, transform 0.2s ease;
+		    margin-top: 20px;
+}
+
+.dark-mode .btn:hover{
+	background-color: #f7c04a;
+		    color: #fff;
+		    transform: scale(1.05);
+}
+
+
+.dark-mode .card{
+	background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.dark-mode .profile-card {
+    background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+/* Headings */
+.dark-mode h2 {
+    color: #ffd54f; /* was #bb86fc */
+}
+
+/* Labels */
+.dark-mode label {
+    color: #e0e0e0;
+}
+
+/* Inputs & Selects */
+.dark-mode input,
+.dark-mode select {
+    background-color: #2c2c2c;
+    color: #f5f5f5;
+    border: 1px solid #555;
+}
+
+.dark-mode input:focus,
+.dark-mode select:focus {
+    border-color: #ffd54f; /* was #bb86fc */
+    background-color: #333;
+}
+
+/* Validation Message */
+.dark-mode .validation-msg {
+    color: #ff6e6e;
+}
+
+/* Valid / Invalid Borders */
+.dark-mode input.valid {
+    border-color: #00e676;
+}
+
+.dark-mode input.invalid {
+    border-color: #ff5252;
+}
+
+/* Buttons */
+.dark-mode button {
+    background-color: #ffd54f; /* was #bb86fc */
+    color: #121212;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.dark-mode button:hover {
+    background-color: #fbc02d; /* was #3700b3 */
+    color: #fff;
+    transform: scale(1.05);
+}
+
+.dark-mode .profile-card i {
+            font-size: 60px;
+            color: #ffd54f;
+            margin-bottom: 20px;
+        }
+
+.dark-mode .profile-card h2 {
+            margin: 10px 0 5px;
+            color: #ffd54f;
+        }
+
+.dark-mode .profile-card p {
+            margin: 6px 0;
+            font-size: 16px;
+            color: #fff;
+        }
+
